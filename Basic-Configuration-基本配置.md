@@ -29,7 +29,7 @@
     - `development` [String] 开发环境sourcemap
     - `production` [String] 生产环境sourcemap
 
-* `webpack.style` [Array] 支持样式的loader, `["css", "less", "stylus", "scss", "sass"]`, 默认支持css 和 less. sass, scss 和 stylus 由npm-install-webpack-plugin自动安装
+* `webpack.style` [Array] 支持样式的loader, `["css", "less", "stylus", "scss", "sass"]`, 默认支持css 和 less. sass, scss 和 stylus 由 `npm-install-webpack-plugin` 自动安装
 
 * `webpack.extractCss` [Boolean] 生产环境是否提取css
 
@@ -37,9 +37,9 @@
 
 * `webpack.spriteMode` [String] 合图，normal (仅1倍图) , retinaonly (仅2倍图), retina (包括1倍及2倍图) 
 
-* `webpack.spriteStyle` [String] 合图样式, 默认支持less. sass, scss 和 stylus 由npm-install-webpack-plugin自动安装
+* `webpack.spriteStyle` [String] 合图样式, 默认支持less. sass, scss 和 stylus 由 `npm-install-webpack-plugin` 自动安装
 
-* `webpack.template` [Array] html模板，["html", "pug", "handlebars"], 默认支持html 和 handlebars 和 pug 由npm-install-webpack-plugin自动安装
+* `webpack.template` [Array] html模板，["html", "pug", "handlebars"], 默认支持html 和 handlebars 和 pug 由 `npm-install-webpack-plugin` 自动安装
 
 * `webpack.compress` [Boolean] 生产环境下资源是否压缩
 
